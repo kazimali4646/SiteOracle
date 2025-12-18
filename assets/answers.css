@@ -1,0 +1,15 @@
+/* Inherits the theme's fonts and colours; only spacing and shape are set here. */
+.siteoracle{margin:1.5em 0;padding:1.25em;border:1px solid rgba(0,0,0,.12);border-radius:12px}
+.siteoracle-title{display:block;font-weight:600;margin-bottom:.5em}
+.siteoracle-row{display:flex;gap:.5em}
+.siteoracle-q{flex:1;min-width:0;padding:.6em .8em;border:1px solid rgba(0,0,0,.25);border-radius:8px;font:inherit}
+.siteoracle-row button{padding:.6em 1.2em;border:0;border-radius:8px;cursor:pointer;font:inherit}
+.siteoracle-row button{background:#1e1e1e;color:#fff}
+.siteoracle-row button:disabled{opacity:.6;cursor:wait}
+.siteoracle-out:empty{display:none}
+.siteoracle-out{margin-top:1em}
+.siteoracle-out p{margin:0 0 .6em}
+.siteoracle-note{opacity:.7}
+.siteoracle-src-label{font-size:.9em;opacity:.75}
+.siteoracle-src{margin:0;padding-left:1.2em;font-size:.95em}
+@media (max-width:480px){.siteoracle-row{flex-direction:column}}
