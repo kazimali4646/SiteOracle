@@ -17,7 +17,7 @@ AI answers from your own pages. Add a question box anywhere with `[siteoracle]`.
 ## Setup
 
 1. Copy the folder to `wp-content/plugins/` and activate it
-2. Add your Anthropic API key under **Settings Ã¢â€ â€™ SiteOracle**. Better still, put it in `wp-config.php` so it stays out of the database:
+2. Add your Anthropic API key under **Settings ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ SiteOracle**. Better still, put it in `wp-config.php` so it stays out of the database:
 
    ```php
    define( 'ANTHROPIC_API_KEY', 'sk-ant-...' );
